@@ -1,0 +1,1184 @@
+onset	duration	sample	trial_type	response_time	stim_file	value
+0.0200000000	n/a	n/a	STATUS	n/a	n/a	999 
+8.2280000000	n/a	n/a	STATUS	n/a	n/a	990 
+9.0560000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+10.5120000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+11.5280000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+12.5480000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+15.3960000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+16.8600000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+17.3000000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+18.3200000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+21.1720000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+22.6360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+23.2880000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+24.3360000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+27.1520000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+28.6160000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+29.6240000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+30.6440000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+33.4800000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+34.9440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+35.3640000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+36.3720000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+39.2080000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+40.6720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+41.0840000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+42.1000000000	n/a	n/a	Feedback: Loss for NA	n/a	n/a	565 
+44.9160000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+46.3800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+47.3920000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+48.4280000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+51.2480000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+52.7080000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+53.1960000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+54.2040000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+57.0400000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+58.5040000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+58.9320000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+59.9480000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+62.7840000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+64.2480000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+64.5880000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+65.6080000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+68.4280000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+69.8920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+70.9040000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+71.9400000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+74.7760000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+76.2360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+77.2480000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+78.2680000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+81.0880000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+82.5480000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+82.9880000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+84.0320000000	n/a	n/a	Feedback: Loss for GW	n/a	n/a	561 
+86.8480000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+88.3120000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+89.3240000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+90.3400000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+93.1760000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+94.6400000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+95.6520000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+96.6720000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+99.4880000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+100.9520000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+101.3080000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+102.3280000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+105.1640000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+106.6280000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+106.9640000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+107.9720000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+110.8080000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+112.2720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+113.2840000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+114.3000000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+117.1360000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+118.6000000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+119.0600000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+120.0800000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+122.9160000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+124.3800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+125.3920000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+126.4080000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+129.2440000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+130.7080000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+131.1240000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+132.1360000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+134.9720000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+136.4360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+137.4480000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+138.4640000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+141.2840000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+142.7480000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+143.1640000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+144.1760000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+147.0120000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+148.4760000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+149.4840000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+150.5040000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+153.3240000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+154.7880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+155.1880000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+156.1960000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+159.0320000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+160.4960000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+161.5080000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+162.5280000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+165.3640000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+166.8240000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+167.8360000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+168.8560000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+171.6760000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+173.1360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+174.1480000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+175.1680000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+178.0040000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+179.4680000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+180.4760000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+181.4960000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+184.3160000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+185.7760000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+186.1400000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+187.1560000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+189.9760000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+191.4400000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+192.4480000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+193.4680000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+196.2880000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+197.7520000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+198.7640000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+199.7800000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+202.6000000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+204.0640000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+205.0760000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+206.0920000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+208.9440000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+210.4080000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+210.9160000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+211.9360000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+214.7560000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+216.2200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+217.2280000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+218.2480000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+221.0840000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+222.5480000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+222.9080000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+223.9240000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+226.7600000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+228.2240000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+229.2360000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+230.2560000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+233.0720000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+234.5360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+235.5480000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+236.5680000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+239.4040000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+240.8640000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+241.2120000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+242.2280000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+245.0640000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+246.5280000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+247.5360000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+248.5560000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+251.3920000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+252.8560000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+253.8640000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+254.8840000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+257.7200000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+259.1840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+260.1960000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+261.2160000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+264.0320000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+265.4960000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+266.5080000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+267.5240000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+270.3600000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+271.8240000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+272.8360000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+273.8560000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+276.6720000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+278.1360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+279.1480000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+280.1680000000	n/a	n/a	Feedback: Loss for GW	n/a	n/a	561 
+282.9840000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+284.4480000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+284.7720000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+285.7960000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+288.6120000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+290.0760000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+291.0880000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+292.1040000000	n/a	n/a	Feedback: Loss for NA	n/a	n/a	565 
+294.9400000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+296.4040000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+297.4160000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+298.4320000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+301.2520000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+302.7160000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+303.0200000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+304.0440000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+306.8800000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+308.3440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+309.3560000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+310.3720000000	n/a	n/a	Feedback: Loss for NA	n/a	n/a	565 
+313.2080000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+314.6720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+314.9880000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+316.0000000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+318.8360000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+320.3000000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+320.6200000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+321.6440000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+324.4800000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+325.9440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+326.3000000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+327.3200000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+330.1560000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+331.6200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+331.9000000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+332.9160000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+335.7360000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+337.1960000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+337.5400000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+338.5600000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+341.3960000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+342.8600000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+343.1880000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+344.2040000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+347.0240000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+348.4840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+349.0520000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+350.0640000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+352.8840000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+354.3480000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+354.7000000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+355.7280000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+358.5440000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+360.0080000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+360.4440000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+361.4680000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+364.2880000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+365.7520000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+366.0840000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+367.0960000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+369.9160000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+371.3800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+372.3880000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+373.4080000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+376.2280000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+377.6920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+378.0360000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+379.0520000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+381.8720000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+383.3360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+383.7240000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+384.7480000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+387.5840000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+389.0440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+390.0560000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+391.0760000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+393.8960000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+395.3560000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+395.7400000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+396.7520000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+399.5880000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+401.0520000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+402.0640000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+403.0840000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+405.9000000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+407.3640000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+407.6920000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+408.7120000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+411.5280000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+412.9920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+413.3560000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+414.3720000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+417.1880000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+418.6520000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+419.6640000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+420.6800000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+423.5160000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+424.9800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+425.9920000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+427.0120000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+429.8280000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+431.2920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+431.7160000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+432.7360000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+435.5720000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+437.0360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+437.3400000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+438.3480000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+441.1680000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+442.6320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+443.1000000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+444.1240000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+446.9440000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+448.4080000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+448.7720000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+449.7880000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+452.6040000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+454.0680000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+455.0800000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+456.0960000000	n/a	n/a	Feedback: Loss for NA	n/a	n/a	565 
+458.9160000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+460.3800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+461.3920000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+462.4120000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+465.2280000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+466.6920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+466.9960000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+468.0200000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+470.8560000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+472.3200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+473.3320000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+474.3520000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+477.1680000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+478.6320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+479.6440000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+480.6600000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+483.4960000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+484.9600000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+485.4920000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+486.5040000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+489.3240000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+490.7880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+491.8000000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+492.8160000000	n/a	n/a	Feedback: Loss for NA	n/a	n/a	565 
+495.6520000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+497.1160000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+498.1280000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+499.1440000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+501.9800000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+503.4440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+503.7240000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+504.7400000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+507.5760000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+509.0400000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+510.0520000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+511.0680000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+513.9040000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+515.3680000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+515.7080000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+516.7280000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+519.5480000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+521.0120000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+522.0240000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+523.0400000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+525.8600000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+527.3240000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+528.3360000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+529.3520000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+532.1720000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+533.6360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+534.6480000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+535.6680000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+538.4840000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+539.9480000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+540.3000000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+541.3240000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+544.1440000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+545.6080000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+545.7800000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+546.8040000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+549.6200000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+551.0840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+552.0960000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+553.1160000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+555.9320000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+557.3960000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+557.7080000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+558.7240000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+561.5760000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+563.0400000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+563.4360000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+564.4520000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+567.2880000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+568.7520000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+569.7640000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+570.7800000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+573.6160000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+575.0800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+576.0920000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+577.1120000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+579.9280000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+581.3920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+582.4040000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+583.4200000000	n/a	n/a	Feedback: Loss for NA	n/a	n/a	565 
+586.2560000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+587.7200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+588.7320000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+589.7520000000	n/a	n/a	Feedback: Loss for GX	n/a	n/a	563 
+592.6040000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+594.0680000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+594.3720000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+595.3960000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+598.2320000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+599.6920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+599.9960000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+601.0040000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+603.8240000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+605.2880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+606.3000000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+607.3160000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+610.1520000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+611.6160000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+612.6280000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+613.6440000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+616.4800000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+617.9440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+618.2840000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+619.3080000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+622.1440000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+623.6040000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+623.9400000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+624.9520000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+627.7680000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+629.2320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+630.2040000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+631.2280000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+634.0640000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+635.5280000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+635.8520000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+636.8760000000	n/a	n/a	Feedback: Loss for GW	n/a	n/a	561 
+639.6920000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+641.1560000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+641.4520000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+642.4680000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+645.3040000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+646.7640000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+647.1080000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+648.1280000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+650.9640000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+652.4280000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+653.4360000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+654.4560000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+657.2920000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+658.7560000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+659.0680000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+660.0840000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+662.9200000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+664.3840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+664.6880000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+665.7120000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+668.5480000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+670.0080000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+670.2960000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+671.3080000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+674.1240000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+675.5880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+676.6000000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+677.6160000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+680.4520000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+681.9160000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+682.2520000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+683.2760000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+686.0960000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+687.5600000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+687.8400000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+688.8560000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+691.6720000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+693.1360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+693.4760000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+694.5000000000	n/a	n/a	Feedback: Loss for GW	n/a	n/a	561 
+697.3160000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+698.7800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+699.7920000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+700.8120000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+703.6280000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+705.0920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+706.1040000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+707.1240000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+709.9400000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+711.4040000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+711.8840000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+712.9000000000	n/a	n/a	Feedback: Loss for GW	n/a	n/a	561 
+715.7200000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+717.1840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+717.6280000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+718.6440000000	n/a	n/a	Feedback: Loss for NX	n/a	n/a	566 
+721.4960000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+722.9600000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+723.2440000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+724.2560000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+726.2800000000	n/a	n/a	STATUS	n/a	n/a	001 
+726.7440000000	n/a	n/a	STATUS	n/a	n/a	epoc
+726.8080000000	n/a	n/a	STATUS	n/a	n/a	990 
+727.6240000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+729.0880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+729.4800000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+730.5000000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+733.3160000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+734.7800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+735.0560000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+736.0760000000	n/a	n/a	Feedback: Loss for NA	n/a	n/a	565 
+738.9120000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+740.3760000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+741.3880000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+742.4080000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+745.2240000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+746.6880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+747.7000000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+748.7200000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+751.5360000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+753.0000000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+754.0120000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+755.0280000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+757.8640000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+759.3280000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+760.3400000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+761.3560000000	n/a	n/a	Feedback: Loss for GX	n/a	n/a	563 
+764.2080000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+765.6720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+766.0960000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+767.1200000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+769.9520000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+771.4160000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+771.7200000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+772.7480000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+775.5640000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+777.0280000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+778.0400000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+779.0600000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+781.8760000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+783.3400000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+783.6640000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+784.6840000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+787.5040000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+788.9680000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+789.9800000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+790.9960000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+793.8160000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+795.2800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+795.6640000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+796.6920000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+799.5280000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+800.9880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+801.2920000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+802.3040000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+805.1200000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+806.5840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+807.5960000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+808.6120000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+811.4480000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+812.9120000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+813.2360000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+814.2560000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+817.0920000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+818.5560000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+818.9120000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+819.9360000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+822.7520000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+824.2160000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+824.5440000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+825.5640000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+828.3960000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+829.8600000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+830.1480000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+831.1560000000	n/a	n/a	Feedback: Loss for NA	n/a	n/a	565 
+833.9760000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+835.4400000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+835.7720000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+836.7840000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+839.6040000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+841.0640000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+841.3840000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+842.4120000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+845.2280000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+846.6920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+846.9880000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+848.0040000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+850.8240000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+852.2880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+852.5640000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+853.5800000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+856.4160000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+857.8800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+858.2240000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+859.2440000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+862.0600000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+863.5240000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+863.8560000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+864.8680000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+867.7040000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+869.1680000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+870.1800000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+871.2000000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+874.0160000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+875.4800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+876.4920000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+877.5120000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+880.3280000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+881.7920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+882.8040000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+883.8240000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+886.6560000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+888.1200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+888.7080000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+889.7320000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+892.5680000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+894.0320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+895.0440000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+896.0640000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+898.8800000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+900.3440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+901.3560000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+902.3760000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+905.1920000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+906.6560000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+907.6680000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+908.6840000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+911.5040000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+912.9680000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+913.3480000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+914.3640000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+917.2160000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+918.6800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+919.6880000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+920.7080000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+923.5280000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+924.9920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+925.3480000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+926.3680000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+929.2040000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+930.6680000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+930.9960000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+932.0120000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+934.8480000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+936.3120000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+937.3240000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+938.3400000000	n/a	n/a	Feedback: Loss for NA	n/a	n/a	565 
+941.1760000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+942.6400000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+943.6520000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+944.6720000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+947.5080000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+948.9680000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+949.9800000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+951.0000000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+953.8160000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+955.2800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+956.2920000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+957.3120000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+960.1280000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+961.5920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+961.9240000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+962.9400000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+965.7560000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+967.2200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+967.5680000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+968.5840000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+971.4200000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+972.8800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+973.1880000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+974.2080000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+977.0440000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+978.5080000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+978.8200000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+979.8360000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+982.6560000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+984.1200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+985.1320000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+986.1520000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+988.9680000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+990.4320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+990.8360000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+991.8600000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+994.6960000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+996.1600000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+997.1680000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+998.1880000000	n/a	n/a	Feedback: Loss for NA	n/a	n/a	565 
+1001.0080000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1002.4720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1003.4800000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1004.5000000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+1007.3200000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+1008.7840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1009.7960000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1010.8120000000	n/a	n/a	Feedback: Loss for NA	n/a	n/a	565 
+1013.6480000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1015.1120000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1016.1240000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1017.1440000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+1019.9600000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+1021.4240000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1022.4360000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1023.4560000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+1026.2720000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1027.7360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1028.7480000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1029.7640000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1032.5840000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1034.0480000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1034.4760000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1035.4920000000	n/a	n/a	Feedback: Loss for GW	n/a	n/a	561 
+1038.3120000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1039.7760000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1040.7840000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1041.8040000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+1044.6400000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1046.1040000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1047.1160000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1048.1320000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1050.9520000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1052.4160000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1053.4280000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1054.4440000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1057.2800000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1058.7440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1059.2920000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1060.3040000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+1063.1400000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1064.6040000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1065.6160000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1066.6360000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1069.4720000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+1070.9320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1071.9440000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1072.9640000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+1075.7800000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1077.2440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1077.6840000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1078.7080000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+1081.5280000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1082.9880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1083.4360000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1084.4520000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+1087.2720000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+1088.7320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1089.0520000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1090.0600000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+1092.8800000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1094.3440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1094.7720000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1095.7920000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+1098.6080000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1100.0720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1100.3880000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1101.4000000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+1104.2200000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1105.6840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1105.9720000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1106.9960000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+1109.8120000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1111.2760000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1112.2880000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1113.3040000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1116.1240000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1117.5880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1117.9720000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1118.9840000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+1121.8200000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1123.2840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1123.6120000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1124.6280000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+1127.4480000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1128.9080000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1129.2760000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1130.2880000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+1133.1240000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1134.5880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1135.0120000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1136.0320000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+1138.8680000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1140.3320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1140.6280000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1141.6440000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+1144.4600000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1145.9240000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1146.2360000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1147.2520000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+1150.0880000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1151.5520000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1152.5640000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1153.5840000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1156.4160000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1157.8800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1158.8920000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1159.9120000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+1162.7480000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1164.2080000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1165.2200000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1166.2400000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1169.0600000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+1170.5200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1171.5320000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1172.5520000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+1175.3720000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1176.8320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1177.1160000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1178.1320000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+1180.9480000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1182.4120000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1182.7160000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1183.7400000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+1186.5560000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1188.0200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1188.4520000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1189.4680000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+1192.3040000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1193.7640000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1194.0680000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1195.0760000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+1197.9120000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+1199.3760000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1199.7320000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1200.7560000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+1203.5920000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+1205.0520000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1205.4360000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1206.4480000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+1209.2680000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1210.7320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1211.0280000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1212.0440000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+1214.8600000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1216.3240000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1216.7000000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1217.7200000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+1220.5400000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1222.0040000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1222.3640000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1223.3800000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+1226.2000000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+1227.6640000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1228.6720000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1229.6960000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+1232.5120000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1233.9760000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1234.9880000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1236.0040000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1238.8400000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+1240.3040000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1241.3160000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1242.3360000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+1245.1520000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1246.6160000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1246.9080000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1247.9280000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+1250.7640000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1252.2280000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1252.7720000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1253.7880000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+1256.6080000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1258.0720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1258.4760000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1259.5000000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+1262.3360000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1263.7960000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1264.1640000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1265.1760000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+1267.9960000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+1269.4600000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1270.4680000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1271.4880000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+1274.3080000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1275.7720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1276.7840000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1277.8000000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1280.6520000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+1282.1160000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1282.5560000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1283.5760000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+1286.3960000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+1287.8600000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1288.2200000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1289.2880000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+1292.2240000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1293.6880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1294.1240000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1295.1480000000	n/a	n/a	Feedback: Loss for NX	n/a	n/a	566 
+1298.0040000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+1299.4640000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1299.8040000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1300.8280000000	n/a	n/a	Feedback: Loss for NW	n/a	n/a	564 
+1303.6440000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+1305.1080000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1305.4200000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1306.4360000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+1309.2720000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1310.8200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1311.1480000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1312.1840000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+1315.1000000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1316.6320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1317.0680000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1318.0960000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+1320.9960000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+1322.5440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1322.8760000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1323.8880000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+1326.7240000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1328.1880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1328.7160000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1329.7320000000	n/a	n/a	Feedback: Loss for NX	n/a	n/a	566 
+1332.5840000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1334.0480000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1335.0600000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1336.0760000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1338.8960000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+1340.3600000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1341.3720000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1342.3920000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+1345.2080000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1346.6720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1347.0760000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1348.1000000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+1350.9200000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+1352.3840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1352.6760000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1353.6920000000	n/a	n/a	Feedback: Reward for GX	n/a	n/a	553 
+1356.5280000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1357.9920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1359.0040000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1360.0240000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1362.8560000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1364.3200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1365.3320000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1366.3520000000	n/a	n/a	Feedback: Loss for GW	n/a	n/a	561 
+1369.1680000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1370.6320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1371.6440000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1372.6640000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1375.4800000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+1376.9440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1377.9560000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1378.9760000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+1381.7920000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1383.2560000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1383.5880000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1384.6040000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+1387.4360000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1388.9000000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1389.2520000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1390.2640000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+1393.1000000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+1394.5600000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1395.5720000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1396.5920000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+1399.4280000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1400.8920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1401.3560000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1402.3680000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+1405.2040000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+1406.6680000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1407.6800000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1408.7000000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+1411.5160000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+1412.9800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1413.9920000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+1415.0120000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+1417.8280000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+1419.2920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1419.6040000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1420.6200000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+1423.4560000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1424.9200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1425.2280000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1426.2480000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+1429.0680000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1430.5280000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1430.8360000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1431.8600000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+1434.6920000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+1436.1560000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1436.4760000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+1437.4840000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+1439.5120000000	n/a	n/a	STATUS	n/a	n/a	001 
+1439.9360000000	n/a	n/a	STATUS	n/a	n/a	epoc
+1439.9920000000	n/a	n/a	STATUS	n/a	n/a	992 
+1440.8120000000	n/a	n/a	STATUS	n/a	n/a	305 
+1442.2760000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1443.3720000000	n/a	n/a	STATUS	n/a	n/a	211 
+1444.2000000000	n/a	n/a	STATUS	n/a	n/a	301 
+1445.6640000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1446.1640000000	n/a	n/a	STATUS	n/a	n/a	211 
+1446.9720000000	n/a	n/a	STATUS	n/a	n/a	301 
+1448.4360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1450.4520000000	n/a	n/a	STATUS	n/a	n/a	222 
+1451.2640000000	n/a	n/a	STATUS	n/a	n/a	304 
+1452.7280000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1454.7400000000	n/a	n/a	STATUS	n/a	n/a	222 
+1455.5560000000	n/a	n/a	STATUS	n/a	n/a	302 
+1457.0200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1457.9160000000	n/a	n/a	STATUS	n/a	n/a	211 
+1458.7280000000	n/a	n/a	STATUS	n/a	n/a	302 
+1460.1920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1462.2040000000	n/a	n/a	STATUS	n/a	n/a	222 
+1463.0200000000	n/a	n/a	STATUS	n/a	n/a	304 
+1464.4840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1464.8440000000	n/a	n/a	STATUS	n/a	n/a	211 
+1465.6600000000	n/a	n/a	STATUS	n/a	n/a	301 
+1467.1240000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1469.1360000000	n/a	n/a	STATUS	n/a	n/a	222 
+1469.9520000000	n/a	n/a	STATUS	n/a	n/a	304 
+1471.4120000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1472.1320000000	n/a	n/a	STATUS	n/a	n/a	212 
+1472.9400000000	n/a	n/a	STATUS	n/a	n/a	305 
+1474.4040000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1474.8920000000	n/a	n/a	STATUS	n/a	n/a	212 
+1475.7120000000	n/a	n/a	STATUS	n/a	n/a	304 
+1477.1760000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1477.5640000000	n/a	n/a	STATUS	n/a	n/a	211 
+1478.3840000000	n/a	n/a	STATUS	n/a	n/a	302 
+1479.8480000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1481.1160000000	n/a	n/a	STATUS	n/a	n/a	211 
+1481.9240000000	n/a	n/a	STATUS	n/a	n/a	302 
+1483.3880000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1484.0880000000	n/a	n/a	STATUS	n/a	n/a	212 
+1484.8960000000	n/a	n/a	STATUS	n/a	n/a	305 
+1486.3600000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1487.2600000000	n/a	n/a	STATUS	n/a	n/a	212 
+1488.0680000000	n/a	n/a	STATUS	n/a	n/a	305 
+1489.5320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1490.9320000000	n/a	n/a	STATUS	n/a	n/a	211 
+1491.7400000000	n/a	n/a	STATUS	n/a	n/a	301 
+1493.2040000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1493.9800000000	n/a	n/a	STATUS	n/a	n/a	212 
+1493.9920000000	n/a	n/a	STATUS	n/a	n/a	003 
+1494.4760000000	n/a	n/a	STATUS	n/a	n/a	epoc
+1494.5600000000	n/a	n/a	STATUS	n/a	n/a	991 
+1495.3920000000	n/a	n/a	STATUS	n/a	n/a	202 
+1496.8520000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1497.5600000000	n/a	n/a	STATUS	n/a	n/a	111 
+1497.5680000000	n/a	n/a	STATUS	n/a	n/a	334 
+1498.3760000000	n/a	n/a	STATUS	n/a	n/a	201 
+1499.8400000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1500.4240000000	n/a	n/a	STATUS	n/a	n/a	111 
+1500.4320000000	n/a	n/a	STATUS	n/a	n/a	333 
+1501.2480000000	n/a	n/a	STATUS	n/a	n/a	201 
+1502.7120000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1503.2640000000	n/a	n/a	STATUS	n/a	n/a	111 
+1503.2720000000	n/a	n/a	STATUS	n/a	n/a	333 
+1504.0880000000	n/a	n/a	STATUS	n/a	n/a	202 
+1505.5520000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1506.2880000000	n/a	n/a	STATUS	n/a	n/a	112 
+1506.2920000000	n/a	n/a	STATUS	n/a	n/a	333 
+1507.1120000000	n/a	n/a	STATUS	n/a	n/a	201 
+1508.5720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1509.1080000000	n/a	n/a	STATUS	n/a	n/a	111 
+1509.1120000000	n/a	n/a	STATUS	n/a	n/a	333 
+1509.9160000000	n/a	n/a	STATUS	n/a	n/a	204 
+1511.3800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1513.3920000000	n/a	n/a	STATUS	n/a	n/a	122 
+1513.3960000000	n/a	n/a	STATUS	n/a	n/a	333 
+1514.2080000000	n/a	n/a	STATUS	n/a	n/a	202 
+1515.6720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1516.1640000000	n/a	n/a	STATUS	n/a	n/a	112 
+1516.1680000000	n/a	n/a	STATUS	n/a	n/a	333 
+1516.9800000000	n/a	n/a	STATUS	n/a	n/a	204 
+1518.4440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1519.1120000000	n/a	n/a	STATUS	n/a	n/a	111 
+1519.1200000000	n/a	n/a	STATUS	n/a	n/a	334 
+1519.9360000000	n/a	n/a	STATUS	n/a	n/a	202 
+1521.4000000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1522.3200000000	n/a	n/a	STATUS	n/a	n/a	111 
+1522.3280000000	n/a	n/a	STATUS	n/a	n/a	333 
+1523.1400000000	n/a	n/a	STATUS	n/a	n/a	205 
+1524.6040000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1526.6160000000	n/a	n/a	STATUS	n/a	n/a	122 
+1526.6200000000	n/a	n/a	STATUS	n/a	n/a	333 
+1527.4320000000	n/a	n/a	STATUS	n/a	n/a	204 
+1528.8960000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1529.6640000000	n/a	n/a	STATUS	n/a	n/a	112 
+1529.6680000000	n/a	n/a	STATUS	n/a	n/a	334 
+1530.4880000000	n/a	n/a	STATUS	n/a	n/a	205 
+1531.9520000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1533.9640000000	n/a	n/a	STATUS	n/a	n/a	122 
+1533.9680000000	n/a	n/a	STATUS	n/a	n/a	333 
+1534.7800000000	n/a	n/a	STATUS	n/a	n/a	205 
+1536.2440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1538.2560000000	n/a	n/a	STATUS	n/a	n/a	122 
+1538.2600000000	n/a	n/a	STATUS	n/a	n/a	333 
+1539.0720000000	n/a	n/a	STATUS	n/a	n/a	204 
+1540.5360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1541.2800000000	n/a	n/a	STATUS	n/a	n/a	111 
+1541.2840000000	n/a	n/a	STATUS	n/a	n/a	334 
+1542.0920000000	n/a	n/a	STATUS	n/a	n/a	201 
+1543.5560000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1544.1720000000	n/a	n/a	STATUS	n/a	n/a	112 
+1544.1760000000	n/a	n/a	STATUS	n/a	n/a	333 
+1544.9840000000	n/a	n/a	STATUS	n/a	n/a	205 
+1546.4440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+1548.4560000000	n/a	n/a	STATUS	n/a	n/a	122 
+1548.4600000000	n/a	n/a	STATUS	n/a	n/a	333 
+1548.4720000000	n/a	n/a	STATUS	n/a	n/a	002 
+1548.8960000000	n/a	n/a	STATUS	n/a	n/a	epoc
+1548.9400000000	n/a	n/a	STATUS	n/a	n/a	993 
+1549.4720000000	n/a	n/a	STATUS	n/a	n/a	406 
+1551.1440000000	n/a	n/a	STATUS	n/a	n/a	661 
+1551.6560000000	n/a	n/a	STATUS	n/a	n/a	401 
+1552.8080000000	n/a	n/a	STATUS	n/a	n/a	661 
+1553.3280000000	n/a	n/a	STATUS	n/a	n/a	404 
+1554.7440000000	n/a	n/a	STATUS	n/a	n/a	661 
+1555.2640000000	n/a	n/a	STATUS	n/a	n/a	402 
+1556.3120000000	n/a	n/a	STATUS	n/a	n/a	661 
+1556.8360000000	n/a	n/a	STATUS	n/a	n/a	402 
+1557.6920000000	n/a	n/a	STATUS	n/a	n/a	661 
+1558.2040000000	n/a	n/a	STATUS	n/a	n/a	401 
+1559.0400000000	n/a	n/a	STATUS	n/a	n/a	661 
+1559.5560000000	n/a	n/a	STATUS	n/a	n/a	406 
+1560.4600000000	n/a	n/a	STATUS	n/a	n/a	661 
+1560.9760000000	n/a	n/a	STATUS	n/a	n/a	402 
+1562.1120000000	n/a	n/a	STATUS	n/a	n/a	661 
+1562.6280000000	n/a	n/a	STATUS	n/a	n/a	404 
+1564.3960000000	n/a	n/a	STATUS	n/a	n/a	661 
+1564.9160000000	n/a	n/a	STATUS	n/a	n/a	403 
+1566.0640000000	n/a	n/a	STATUS	n/a	n/a	661 
+1566.5880000000	n/a	n/a	STATUS	n/a	n/a	406 
+1567.5280000000	n/a	n/a	STATUS	n/a	n/a	661 
+1568.0400000000	n/a	n/a	STATUS	n/a	n/a	401 
+1569.0440000000	n/a	n/a	STATUS	n/a	n/a	661 
+1569.5600000000	n/a	n/a	STATUS	n/a	n/a	401 
+1570.2440000000	n/a	n/a	STATUS	n/a	n/a	661 
+1570.7600000000	n/a	n/a	STATUS	n/a	n/a	401 
+1571.5160000000	n/a	n/a	STATUS	n/a	n/a	661 
+1572.0280000000	n/a	n/a	STATUS	n/a	n/a	401 
+1572.6160000000	n/a	n/a	STATUS	n/a	n/a	661 
+1573.1320000000	n/a	n/a	STATUS	n/a	n/a	406 
+1574.0840000000	n/a	n/a	STATUS	n/a	n/a	661 
+1574.6000000000	n/a	n/a	STATUS	n/a	n/a	404 
+1576.2680000000	n/a	n/a	STATUS	n/a	n/a	661 
+1576.7880000000	n/a	n/a	STATUS	n/a	n/a	405 
+1577.6280000000	n/a	n/a	STATUS	n/a	n/a	661 
+1578.1400000000	n/a	n/a	STATUS	n/a	n/a	403 
+1579.0520000000	n/a	n/a	STATUS	n/a	n/a	661 
+1579.5760000000	n/a	n/a	STATUS	n/a	n/a	405 
+1580.4200000000	n/a	n/a	STATUS	n/a	n/a	661 
+1580.9480000000	n/a	n/a	STATUS	n/a	n/a	405 
+1581.6160000000	n/a	n/a	STATUS	n/a	n/a	661 
+1582.1320000000	n/a	n/a	STATUS	n/a	n/a	404 
+1583.4480000000	n/a	n/a	STATUS	n/a	n/a	661 
+1583.9680000000	n/a	n/a	STATUS	n/a	n/a	404 
+1584.7360000000	n/a	n/a	STATUS	n/a	n/a	661 
+1585.2560000000	n/a	n/a	STATUS	n/a	n/a	405 
+1586.1760000000	n/a	n/a	STATUS	n/a	n/a	661 
+1586.6920000000	n/a	n/a	STATUS	n/a	n/a	402 
+1588.1120000000	n/a	n/a	STATUS	n/a	n/a	661 
+1588.6280000000	n/a	n/a	STATUS	n/a	n/a	403 
+1589.4600000000	n/a	n/a	STATUS	n/a	n/a	661 
+1589.9800000000	n/a	n/a	STATUS	n/a	n/a	405 
+1590.7120000000	n/a	n/a	STATUS	n/a	n/a	661 
+1591.2320000000	n/a	n/a	STATUS	n/a	n/a	402 
+1592.2760000000	n/a	n/a	STATUS	n/a	n/a	661 
+1592.8040000000	n/a	n/a	STATUS	n/a	n/a	402 
+1593.2840000000	n/a	n/a	STATUS	n/a	n/a	661 
+1593.8040000000	n/a	n/a	STATUS	n/a	n/a	405 
+1594.5880000000	n/a	n/a	STATUS	n/a	n/a	661 
+1595.1080000000	n/a	n/a	STATUS	n/a	n/a	404 
+1595.7960000000	n/a	n/a	STATUS	n/a	n/a	661 
+1596.3080000000	n/a	n/a	STATUS	n/a	n/a	403 
+1596.9680000000	n/a	n/a	STATUS	n/a	n/a	661 
+1597.4760000000	n/a	n/a	STATUS	n/a	n/a	406 
+1598.0400000000	n/a	n/a	STATUS	n/a	n/a	661 
+1598.5640000000	n/a	n/a	STATUS	n/a	n/a	404 
+1599.5200000000	n/a	n/a	STATUS	n/a	n/a	661 
+1600.0320000000	n/a	n/a	STATUS	n/a	n/a	405 
+1600.7160000000	n/a	n/a	STATUS	n/a	n/a	661 
+1601.2360000000	n/a	n/a	STATUS	n/a	n/a	403 
+1601.7760000000	n/a	n/a	STATUS	n/a	n/a	661 
+1602.2880000000	n/a	n/a	STATUS	n/a	n/a	402 
+1602.8800000000	n/a	n/a	STATUS	n/a	n/a	661 
+1603.3880000000	n/a	n/a	STATUS	n/a	n/a	403 
+1603.9440000000	n/a	n/a	STATUS	n/a	n/a	661 
+1604.4560000000	n/a	n/a	STATUS	n/a	n/a	406 
+1605.1520000000	n/a	n/a	STATUS	n/a	n/a	661 
+1605.6600000000	n/a	n/a	STATUS	n/a	n/a	404 
+1606.6960000000	n/a	n/a	STATUS	n/a	n/a	661 
+1607.2120000000	n/a	n/a	STATUS	n/a	n/a	403 
+1607.7680000000	n/a	n/a	STATUS	n/a	n/a	661 
+1608.2800000000	n/a	n/a	STATUS	n/a	n/a	402 
+1608.8360000000	n/a	n/a	STATUS	n/a	n/a	661 
+1609.3520000000	n/a	n/a	STATUS	n/a	n/a	403 
+1609.8800000000	n/a	n/a	STATUS	n/a	n/a	661 
+1610.4040000000	n/a	n/a	STATUS	n/a	n/a	406 
+1611.1360000000	n/a	n/a	STATUS	n/a	n/a	661 
+1611.6560000000	n/a	n/a	STATUS	n/a	n/a	401 
+1612.2080000000	n/a	n/a	STATUS	n/a	n/a	662 
+1612.7240000000	n/a	n/a	STATUS	n/a	n/a	401 
+1613.6440000000	n/a	n/a	STATUS	n/a	n/a	661 
+1614.1600000000	n/a	n/a	STATUS	n/a	n/a	405 
+1614.8560000000	n/a	n/a	STATUS	n/a	n/a	661 
+1615.3800000000	n/a	n/a	STATUS	n/a	n/a	406 
+1616.1360000000	n/a	n/a	STATUS	n/a	n/a	661 
+1622.1480000000	n/a	n/a	STATUS	n/a	n/a	004 

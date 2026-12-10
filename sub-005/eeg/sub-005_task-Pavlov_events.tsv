@@ -1,0 +1,122 @@
+onset	duration	sample	trial_type	response_time	stim_file	value
+0.0640000000	n/a	n/a	STATUS	n/a	n/a	999 
+35.5920000000	n/a	n/a	STATUS	n/a	n/a	999 
+44.0560000000	n/a	n/a	STATUS	n/a	n/a	999 
+46.4280000000	n/a	n/a	STATUS	n/a	n/a	990 
+47.7320000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+50.1200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+51.1280000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+52.1680000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+55.4080000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+57.7840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+58.7920000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+59.8120000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+63.0720000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+65.4480000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+65.7720000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+66.7920000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+70.0520000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+72.4280000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+73.4360000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+74.4560000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+77.7160000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+80.0920000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+80.2600000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+81.2680000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+84.5280000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+86.9040000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+87.9160000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+88.9360000000	n/a	n/a	Feedback: Loss for GX	n/a	n/a	563 
+91.3200000000	n/a	n/a	STATUS	n/a	n/a	001 
+91.7920000000	n/a	n/a	STATUS	n/a	n/a	epoc
+91.8200000000	n/a	n/a	STATUS	n/a	n/a	990 
+93.0400000000	n/a	n/a	Target onset Go Null Trial	n/a	n/a	103 
+95.4160000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+96.4280000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+97.4440000000	n/a	n/a	Feedback: Loss for GX	n/a	n/a	563 
+100.7040000000	n/a	n/a	Target onset Go to Avoid	n/a	n/a	102 
+103.0800000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+104.0920000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+105.1280000000	n/a	n/a	Feedback: Reward for GA	n/a	n/a	552 
+108.3520000000	n/a	n/a	Target onset Go to Win	n/a	n/a	101 
+110.7280000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+111.2120000000	n/a	n/a	Response: Key Press	n/a	n/a	011 
+112.2400000000	n/a	n/a	Feedback: Loss for GW	n/a	n/a	561 
+115.4680000000	n/a	n/a	Target onset NoGo to Avoid	n/a	n/a	105 
+117.8440000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+118.8520000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+119.8720000000	n/a	n/a	Feedback: Reward for NA	n/a	n/a	555 
+123.1000000000	n/a	n/a	Target onset NoGo to Win	n/a	n/a	104 
+125.4720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+126.4840000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+127.5000000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+130.7440000000	n/a	n/a	Target onset NoGo Null	n/a	n/a	106 
+133.1200000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+134.1320000000	n/a	n/a	Response: No Response	n/a	n/a	022 
+135.1480000000	n/a	n/a	Feedback: Reward for NX	n/a	n/a	556 
+137.2200000000	n/a	n/a	STATUS	n/a	n/a	001 
+137.6880000000	n/a	n/a	STATUS	n/a	n/a	epoc
+137.7280000000	n/a	n/a	STATUS	n/a	n/a	991 
+138.9560000000	n/a	n/a	STATUS	n/a	n/a	204 
+141.3320000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+143.3600000000	n/a	n/a	STATUS	n/a	n/a	222 
+143.3640000000	n/a	n/a	STATUS	n/a	n/a	333 
+143.3720000000	n/a	n/a	Feedback: Reward for NW	n/a	n/a	554 
+144.5960000000	n/a	n/a	STATUS	n/a	n/a	205 
+146.9720000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+148.9840000000	n/a	n/a	STATUS	n/a	n/a	222 
+148.9880000000	n/a	n/a	STATUS	n/a	n/a	333 
+150.2080000000	n/a	n/a	STATUS	n/a	n/a	202 
+152.5840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+152.9680000000	n/a	n/a	STATUS	n/a	n/a	112 
+152.9720000000	n/a	n/a	STATUS	n/a	n/a	333 
+154.2000000000	n/a	n/a	STATUS	n/a	n/a	201 
+156.5760000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+158.5840000000	n/a	n/a	STATUS	n/a	n/a	222 
+158.5920000000	n/a	n/a	STATUS	n/a	n/a	334 
+158.6120000000	n/a	n/a	STATUS	n/a	n/a	002 
+159.1080000000	n/a	n/a	STATUS	n/a	n/a	epoc
+159.1720000000	n/a	n/a	STATUS	n/a	n/a	992 
+160.4080000000	n/a	n/a	STATUS	n/a	n/a	302 
+162.7840000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+164.8120000000	n/a	n/a	STATUS	n/a	n/a	222 
+164.8200000000	n/a	n/a	Feedback: Loss for GA	n/a	n/a	562 
+164.8280000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+166.0520000000	n/a	n/a	STATUS	n/a	n/a	301 
+168.4280000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+170.4360000000	n/a	n/a	STATUS	n/a	n/a	222 
+170.4400000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+171.6600000000	n/a	n/a	STATUS	n/a	n/a	305 
+174.0360000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+176.0480000000	n/a	n/a	STATUS	n/a	n/a	222 
+176.0520000000	n/a	n/a	Feedback: Loss for NA	n/a	n/a	565 
+176.0560000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+177.2720000000	n/a	n/a	STATUS	n/a	n/a	304 
+179.6480000000	n/a	n/a	Target onset Response Window	n/a	n/a	778 
+181.6920000000	n/a	n/a	STATUS	n/a	n/a	222 
+181.6960000000	n/a	n/a	Feedback: Reward for GW	n/a	n/a	551 
+181.7080000000	n/a	n/a	STATUS	n/a	n/a	003 
+182.2080000000	n/a	n/a	STATUS	n/a	n/a	epoc
+182.2440000000	n/a	n/a	STATUS	n/a	n/a	993 
+182.7640000000	n/a	n/a	STATUS	n/a	n/a	405 
+183.6800000000	n/a	n/a	STATUS	n/a	n/a	662 
+184.1960000000	n/a	n/a	STATUS	n/a	n/a	406 
+185.2320000000	n/a	n/a	STATUS	n/a	n/a	661 
+185.7520000000	n/a	n/a	STATUS	n/a	n/a	404 
+187.0320000000	n/a	n/a	STATUS	n/a	n/a	662 
+187.5560000000	n/a	n/a	STATUS	n/a	n/a	401 
+187.7200000000	n/a	n/a	STATUS	n/a	n/a	661 
+188.2400000000	n/a	n/a	STATUS	n/a	n/a	403 
+191.7800000000	n/a	n/a	STATUS	n/a	n/a	402 
+192.6640000000	n/a	n/a	STATUS	n/a	n/a	661 
+192.6800000000	n/a	n/a	STATUS	n/a	n/a	004 
+193.1280000000	n/a	n/a	STATUS	n/a	n/a	epoc
+193.1360000000	n/a	n/a	STATUS	n/a	n/a	123 
+227.7440000000	n/a	n/a	STATUS	n/a	n/a	epoc
+227.7560000000	n/a	n/a	STATUS	n/a	n/a	123 
+249.7040000000	n/a	n/a	STATUS	n/a	n/a	epoc
+249.7280000000	n/a	n/a	STATUS	n/a	n/a	123 
+280.3040000000	n/a	n/a	STATUS	n/a	n/a	epoc
+280.3120000000	n/a	n/a	STATUS	n/a	n/a	123 
+280.3760000000	n/a	n/a	STATUS	n/a	n/a	801 
+2070.0880000000	n/a	n/a	STATUS	n/a	n/a	cal+
