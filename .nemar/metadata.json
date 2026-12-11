@@ -1,27 +1,70 @@
 {
   "version": "2.0",
-  "dataset_id": "on009189",
-  "source": "openneuro",
-  "source_id": "ds009189",
+  "pipeline_stage": "enriched",
   "title": "EEG: Pavlovian Go/NoGo Reinforcement Learning",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "James F Cavanagh  jcavanagh@unm.edu": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009189.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on009189",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on009189",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.1.1",
-  "recording_modality": [
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".bmp",
+    ".db",
+    ".fdt",
+    ".jpg",
+    ".json",
+    ".m",
+    ".md",
+    ".set",
+    ".tsv"
+  ],
+  "description": "EEG recordings from 34 participants performing a Pavlovian reinforcement learning task, also known as an orthogonal go/nogo task, in which action and valence are decoupled. Data were collected around 2012 at Brown University and shared in 2026 for re-analysis. The dataset includes null trials (button press/abstain prompts) and reward/loss outcomes corresponding to positive and negative prediction errors.",
+  "methods_description": "Participants completed a Pavlovian go/nogo reinforcement learning task programmed in Matlab while EEG was recorded. Null trials were button press/abstain prompts, and reward/loss outcomes reflect good or bad feedback.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "reinforcement learning"
+    },
+    {
+      "term": "Pavlovian bias"
+    },
+    {
+      "term": "go/nogo task"
+    },
+    {
+      "term": "prediction error"
+    },
+    {
+      "term": "Reward",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012201"
+    }
+  ],
+  "source_hash": "dfe8be5b4e0187419d4c9fc970b7f973f8106024536d0d8a535fdb7f50733ee4"
 }
