@@ -1,12 +1,41 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "EEG: Pavlovian Go/NoGo Reinforcement Learning",
+  "description": "EEG recordings from 34 participants performing a Pavlovian reinforcement learning task, also known as an orthogonal go/nogo task. The task crosses action (go/nogo) with outcome valence, so reward and loss outcomes reflect positive and negative prediction errors. Data were collected around 2012 at Brown University and shared in 2026 for re-analysis (Marino & Cavanagh). No metadata on participants are available.",
+  "methods_description": "Participants completed a Pavlovian go/nogo reinforcement learning task programmed in Matlab while EEG was recorded. Null trials were button press/abstain prompts. Reward and loss outcomes correspond to good and bad outcomes (positive and negative prediction errors).",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "James F Cavanagh  jcavanagh@unm.edu": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "reinforcement learning"
+    },
+    {
+      "term": "Pavlovian"
+    },
+    {
+      "term": "go/nogo"
+    },
+    {
+      "term": "prediction error"
+    },
+    {
+      "term": "Reward",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012201"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009189.v1.0.0",
@@ -24,12 +53,12 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "8.54 GB (113 files)"
   ],
   "formats": [
     ".bmp",
@@ -41,30 +70,6 @@
     ".md",
     ".set",
     ".tsv"
-  ],
-  "description": "EEG recordings from 34 participants performing a Pavlovian reinforcement learning task, also known as an orthogonal go/nogo task, in which action and valence are decoupled. Data were collected around 2012 at Brown University and shared in 2026 for re-analysis. The dataset includes null trials (button press/abstain prompts) and reward/loss outcomes corresponding to positive and negative prediction errors.",
-  "methods_description": "Participants completed a Pavlovian go/nogo reinforcement learning task programmed in Matlab while EEG was recorded. Null trials were button press/abstain prompts, and reward/loss outcomes reflect good or bad feedback.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "reinforcement learning"
-    },
-    {
-      "term": "Pavlovian bias"
-    },
-    {
-      "term": "go/nogo task"
-    },
-    {
-      "term": "prediction error"
-    },
-    {
-      "term": "Reward",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012201"
-    }
   ],
   "source_hash": "dfe8be5b4e0187419d4c9fc970b7f973f8106024536d0d8a535fdb7f50733ee4"
 }
