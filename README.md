@@ -1,1 +1,3 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on009189-blue)](https://doi.org/10.82901/nemar.on009189)
+
   34 subjects taking a Pavlovian reinforcement learning task.     AKA an orthogonal go/nogo task.     Task included in Matlab programming language.   Data collected ~2012 at Brown University. Uploaded in 2026 for re-analysis in Marino & Cavanagh     No meta-data on subjects are available.      Null trials are just button press/abstain prompts.     Reward/Loss are positive/negative prediction errors, or good/bad outcome.     - James F Cavanagh 12/10/26
