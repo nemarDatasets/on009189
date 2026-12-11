@@ -1,0 +1,12 @@
+{
+    "Name": "EEG: Pavlovian Go/NoGo Reinforcement Learning",
+    "ReferencesAndLinks": [
+        "https://www.jneurosci.org/content/33/19/8541"
+    ],
+    "Authors": [
+        "James F Cavanagh  jcavanagh@unm.edu"
+    ],
+    "License": "CC0",
+    "BIDSVersion": "1.1.1",
+    "DatasetDOI": "doi:10.18112/openneuro.ds009189.v1.0.0"
+}
